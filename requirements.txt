@@ -1,5 +1,0 @@
-streamlit>=1.40
-plotly>=5.20
-numpy>=1.26
-sympy>=1.12
-pandas>=2.0
